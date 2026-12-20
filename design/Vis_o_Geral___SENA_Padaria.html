@@ -1,0 +1,802 @@
+<!DOCTYPE html><html lang="pt"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visão Geral — SENA Padaria ERP</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="737a3892564a1b8a===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-navy': '#06246B',
+        'brand-navy-deep': '#04184A',
+        'brand-blue': '#1D63ED',
+        'brand-emerald': '#15803D',
+        'brand-emerald-bright': '#4ADE80',
+        'brand-red': '#EF4444',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#001142',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#06246B',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#0052D3',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#2A6BF5',
+        'light-on-secondary-container': '#FEFCFF',
+        'light-tertiary': '#006E2D',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#C5FFC8',
+        'light-on-tertiary-container': '#003914',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8F9FF',
+        'light-on-background': '#0B1C30',
+        'light-surface': '#F8F9FF',
+        'light-surface-dim': '#CBDBF5',
+        'light-surface-bright': '#F8F9FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#EFF4FF',
+        'light-surface-container': '#E5EEFF',
+        'light-surface-container-high': '#DCE9FF',
+        'light-surface-container-highest': '#D3E4FE',
+        'light-on-surface': '#0B1C30',
+        'light-surface-variant': '#E1E1EF',
+        'light-on-surface-variant': '#505F76',
+        'light-outline': '#757682',
+        'light-outline-variant': '#DCE4F2',
+        'light-inverse-surface': '#213145',
+        'light-inverse-on-surface': '#EAF1FF',
+        'light-inverse-primary': '#B6C4FF',
+        'light-shadow': '#06246B',
+        'light-scrim': '#000000',
+        'dark-primary': '#B6C4FF',
+        'dark-on-primary': '#102A71',
+        'dark-primary-container': '#06246B',
+        'dark-on-primary-container': '#FFFFFF',
+        'dark-secondary': '#B3C5FF',
+        'dark-on-secondary': '#002A76',
+        'dark-secondary-container': '#0058E2',
+        'dark-on-secondary-container': '#D8DFFF',
+        'dark-tertiary': '#62DF7D',
+        'dark-on-tertiary': '#003914',
+        'dark-tertiary-container': '#003211',
+        'dark-on-tertiary-container': '#7FFC97',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#031427',
+        'dark-on-background': '#D3E4FE',
+        'dark-surface': '#031427',
+        'dark-surface-dim': '#031427',
+        'dark-surface-bright': '#2A3A4F',
+        'dark-surface-container-lowest': '#000F21',
+        'dark-surface-container-low': '#0B1C30',
+        'dark-surface-container': '#102034',
+        'dark-surface-container-high': '#1B2B3F',
+        'dark-surface-container-highest': '#26364A',
+        'dark-on-surface': '#D3E4FE',
+        'dark-surface-variant': '#444651',
+        'dark-on-surface-variant': '#C5C5D2',
+        'dark-outline': '#8F909C',
+        'dark-outline-variant': '#444651',
+        'dark-inverse-surface': '#D3E4FE',
+        'dark-inverse-on-surface': '#213145',
+        'dark-inverse-primary': '#455AA2',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '20px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '28px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.75px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '14px', letterSpacing: '0.6px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Text:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+
+  <div class="min-h-screen flex flex-col lg:flex-row bg-gradient-to-br from-light-surface via-light-surface-container-low to-light-surface-container">
+
+    <!-- Persistent Left Sidebar -->
+    <aside class="w-full lg:w-64 shrink-0 bg-light-surface-container-lowest border-b lg:border-b-0 lg:border-r border-light-outline-variant flex flex-col justify-between p-gutter-lg gap-gutter-xl lg:min-h-screen">
+      <div class="flex flex-col gap-gutter-xl">
+        <!-- Brand Mark -->
+        <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+          <div class="flex items-center gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAetUUBs5gLYxuVitkHpveadLLQE8iV5b36QviJCamto-dxrkGSA9FZPZ5qeWYPyH62dUJ56bBwesVan19HSgCbw2puv-zoYbg1KqfKBG7PmrINcO-LP6PtsNWGENvQAjHPgEUto4TARWOzPnjK2_lau2Pk8yOlbP2K_4um_3hWGfcdboyjx7H_YDxncsRh7P3OHiLUgfqMmlLXIp5obPZzadWLUjvg8P5qqrbT2moE2wV516UEZNAQrQ" alt="Logotipo SENA" class="w-10 h-10 rounded-md object-contain shrink-0 shadow-sm" data-stitch-original-src="9e5494eccc18d271===../../uploads/sena-logo-bc656b.png">
+            <div class="flex flex-col">
+              <span class="font-headline text-title-lg text-light-primary leading-none" data-design-text-token="title-lg">SENA</span>
+              <span class="font-label text-label-sm uppercase text-light-on-surface-variant tracking-wider" data-design-text-token="label-sm">PADARIA</span>
+            </div>
+          </div>
+          <button type="button" id="mobile-menu-btn" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded-full border border-light-outline-variant text-light-on-surface-variant hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav id="sidebar-nav" aria-label="Navegação principal" class="hidden lg:flex flex-col gap-gutter-xs">
+          <a href="#visao-geral" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full bg-light-primary-container text-light-on-primary-container shadow-sm transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">dashboard</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Visão geral</span>
+          </a>
+          <a href="#calculadora" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calculate</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Calculadora de preço</span>
+          </a>
+          <a href="#fluxo" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">monitoring</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Fluxo de caixa</span>
+          </a>
+          <a href="#funcionarios" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">badge</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Funcionários</span>
+          </a>
+          <a href="#assistente" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat_bubble</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Assistente</span>
+          </a>
+          <a href="#equipa" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">group</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Equipa</span>
+          </a>
+          <a href="#relatorios" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">analytics</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Relatórios</span>
+          </a>
+          <a href="#conta" class="flex items-center gap-gutter-sm px-4 py-2.5 rounded-full text-light-on-surface-variant hover:text-light-primary hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">person</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Conta</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Sidebar User Card -->
+      <div class="hidden lg:flex items-center justify-between gap-gutter-sm p-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <div class="w-8 h-8 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-label text-label-lg">
+            <span data-design-text-token="label-lg">E</span>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-title text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Enzo Nhanala</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Padaria</span>
+          </div>
+        </div>
+        <span class="material-symbols-outlined text-title-md text-light-on-surface-variant" aria-hidden="true">unfold_more</span>
+      </div>
+    </aside>
+
+    <!-- Main Dashboard Content -->
+    <main class="flex-1 p-gutter-md sm:p-gutter-xl lg:p-page-margin max-w-7xl mx-auto w-full flex flex-col gap-gutter-lg">
+
+      <!-- Top Header -->
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase text-light-secondary" data-design-text-token="label-md">PAINEL</span>
+          <h1 class="font-headline text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">Bem-vindo, Enzo Nhanala</h1>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <!-- Sync Status -->
+          <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant shadow-sm">
+            <!-- COMPONENT: badge-dot -->
+            <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Sincronizado" class="inline-block w-2 h-2 rounded-full bg-brand-emerald"></span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">sincronizado</span>
+          </div>
+
+          <!-- Quick Action CTA -->
+          <!-- COMPONENT: button-with-icon -->
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" id="btn-novo-movimento" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-2 rounded-full bg-light-secondary text-light-on-secondary hover:bg-light-primary-container active:scale-95 transition-colors duration-state-change ease-state-change shadow-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-secondary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-lg" data-design-text-token="label-lg">Novo movimento</span>
+          </button>
+
+          <!-- User Avatar -->
+          <div class="w-9 h-9 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-primary font-label text-label-lg flex items-center justify-center shadow-sm">
+            <span data-design-text-token="label-lg">E</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Welcome / Quick Tip Banner -->
+      <section id="welcome-banner" class="flex items-center justify-between gap-gutter-md px-gutter-md py-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-title-md text-light-secondary shrink-0" aria-hidden="true">info</span>
+          <p class="font-body text-body-sm text-light-on-surface text-pretty" data-design-text-token="body-sm">
+            Começa pela <strong class="font-semibold text-light-primary">Calculadora de preço</strong> ou regista um movimento no <strong class="font-semibold text-light-primary">Fluxo de caixa</strong>.
+          </p>
+        </div>
+        <button type="button" id="close-banner-btn" aria-label="Fechar aviso" class="text-light-on-surface-variant hover:text-light-primary p-1 rounded-full transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </section>
+
+      <!-- Hero Balance Card (Brand Navy) -->
+      <section aria-label="Saldo de hoje" class="rounded-xl bg-gradient-to-br from-brand-navy via-light-primary-container to-brand-navy-deep text-light-on-primary-container p-gutter-xl shadow-md flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <span class="font-label text-label-md uppercase text-light-inverse-primary" data-design-text-token="label-md">SALDO DE HOJE</span>
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+              <span class="material-symbols-outlined text-body-sm" aria-hidden="true">trending_up</span>
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+14,8% vs ontem</span>
+            </span>
+          </div>
+
+          <div class="flex items-baseline gap-gutter-md flex-wrap">
+            <h2 id="hero-balance" class="font-display text-display-lg-mobile sm:text-display-lg text-brand-emerald-bright tabular-nums" data-design-text-token="display-lg">MT 18.450,00</h2>
+          </div>
+
+          <p id="hero-subtitle" class="font-body text-body-md text-light-inverse-on-surface tabular-nums" data-design-text-token="body-md">
+            42 vendas · 4 saídas
+          </p>
+        </div>
+
+        <!-- Right Side: Dynamic Split + Period Toggle -->
+        <div class="flex flex-col sm:flex-row lg:flex-col items-start sm:items-center lg:items-end gap-gutter-md">
+          <!-- Period Switcher -->
+          <div class="inline-flex p-1 rounded-full bg-light-primary border border-light-secondary-container" role="group" aria-label="Período do saldo">
+            <button type="button" data-period="hoje" class="period-btn px-3.5 py-1 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">Hoje</span>
+            </button>
+            <button type="button" data-period="semana" class="period-btn px-3.5 py-1 rounded-full text-light-inverse-primary hover:text-light-on-primary-container font-label text-label-sm transition-colors duration-state-change">
+              <span data-design-text-token="label-sm">7 dias</span>
+            </button>
+          </div>
+
+          <!-- Entradas / Saídas Split -->
+          <div class="flex items-center gap-gutter-lg">
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm uppercase text-light-inverse-primary" data-design-text-token="label-sm">Entradas</span>
+              <span id="hero-entradas" class="font-headline text-title-lg text-brand-emerald-bright tabular-nums" data-design-text-token="title-lg">+ MT 21.200,00</span>
+            </div>
+            <div class="w-px h-8 bg-light-secondary-container"></div>
+            <div class="flex flex-col">
+              <span class="font-label text-label-sm uppercase text-light-inverse-primary" data-design-text-token="label-sm">Saídas</span>
+              <span id="hero-saidas" class="font-headline text-title-lg text-light-error-container tabular-nums" data-design-text-token="title-lg">– MT 2.750,00</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3-Column Quick Insights Strip -->
+      <section aria-label="Destaques rápidos" class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-interactive -->
+        <a href="#produto-top" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:-translate-y-0.5 shadow-sm transition-transform duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Produto top</span>
+            <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pão Francês</span>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-sm tabular-nums" data-design-text-token="label-sm">148 un.</span>
+        </a>
+
+        <!-- COMPONENT: card-interactive-2 -->
+        <div role="button" tabindex="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:-translate-y-0.5 shadow-sm transition-transform duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm cursor-pointer">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Hora mais forte</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">08:00 – 09:00</span>
+          </div>
+          <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">schedule</span>
+        </div>
+
+        <a href="#funcionarios" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full p-gutter-md rounded-lg bg-light-surface-container-lowest border border-light-outline-variant hover:border-light-secondary hover:-translate-y-0.5 shadow-sm transition-transform duration-state-change ease-state-change flex items-center justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Funcionários</span>
+            <span class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">4 ativo(s)</span>
+          </div>
+          <span class="inline-flex items-center px-2.5 py-1 rounded-full bg-success-container text-on-success-container font-label text-label-sm" data-design-text-token="label-sm">Turno manhã</span>
+        </a>
+      </section>
+
+      <!-- 3-Column Financial KPIs -->
+      <section aria-label="Resumo financeiro" class="grid grid-cols-1 md:grid-cols-3 gap-gutter-md items-stretch">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">SALDO ACTUAL</h3>
+            <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">MT 142.890,00</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Entradas – saídas, tudo o tempo</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">ESTE MÊS</h3>
+            <!-- COMPONENT: badge-success -->
+            <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-success-container text-on-success-container">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">+18,4%</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-headline text-headline-md text-brand-emerald tabular-nums" data-design-text-token="headline-md">MT 64.320,00</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">186 movimento(s) este mês</p>
+          </div>
+        </article>
+
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">PRODUTOS / SERVIÇOS</h3>
+            <span class="w-8 h-8 rounded-full bg-light-surface-container-low text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">inventory_2</span>
+            </span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs">
+            <p class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">18</p>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">com preço calculado</p>
+          </div>
+        </article>
+      </section>
+
+      <!-- Recent Movements Card (Interactive Filterable List) -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col gap-gutter-md">
+        <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-sm">
+          <div class="flex items-center gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">MOVIMENTOS RECENTES</h3>
+            <!-- COMPONENT: badge-numeric -->
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center px-2 py-0.5 rounded-full bg-light-surface-container text-light-primary-container">
+              <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">4</span>
+            </span>
+          </div>
+
+          <div class="flex items-center gap-gutter-sm">
+            <div class="inline-flex p-0.5 rounded-full bg-light-surface-container-low border border-light-outline-variant" role="group" aria-label="Filtrar movimentos">
+              <button type="button" data-filter="todos" class="mov-filter-btn px-3 py-1 rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-sm transition-colors duration-state-change">Todos</button>
+              <button type="button" data-filter="entrada" class="mov-filter-btn px-3 py-1 rounded-full text-light-on-surface-variant hover:text-light-primary font-label text-label-sm transition-colors duration-state-change">Entradas</button>
+              <button type="button" data-filter="saida" class="mov-filter-btn px-3 py-1 rounded-full text-light-on-surface-variant hover:text-light-primary font-label text-label-sm transition-colors duration-state-change">Saídas</button>
+            </div>
+
+            <!-- COMPONENT: button-secondary -->
+            <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-4 py-1.5 rounded-full bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Ver tudo</span>
+            </button>
+          </div>
+        </header>
+
+        <div id="movements-list" class="divide-y divide-light-outline-variant">
+          <div class="mov-row py-3 flex items-center justify-between gap-gutter-md" data-type="entrada">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">south_west</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Venda balcão — Pão Francês &amp; Croissants</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Hoje · 08:42 · Caixa 01</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-brand-emerald tabular-nums shrink-0" data-design-text-token="title-md">+ MT 2.450,00</span>
+          </div>
+
+          <div class="mov-row py-3 flex items-center justify-between gap-gutter-md" data-type="entrada">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-full bg-success-container text-on-success-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">south_west</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Encomenda — Café Central</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Hoje · 07:15 · Transferência</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-brand-emerald tabular-nums shrink-0" data-design-text-token="title-md">+ MT 4.200,00</span>
+          </div>
+
+          <div class="mov-row py-3 flex items-center justify-between gap-gutter-md" data-type="saida">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Compra farinha de trigo 50kg (2 sacos)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Hoje · 06:30 · Fornecedor Moagem</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-error tabular-nums shrink-0" data-design-text-token="title-md">– MT 1.850,00</span>
+          </div>
+
+          <div class="mov-row py-3 flex items-center justify-between gap-gutter-md" data-type="saida">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="w-9 h-9 rounded-full bg-light-error-container text-light-on-error-container flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">north_east</span>
+              </span>
+              <div class="flex flex-col">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Recarga energia EDM (Forno)</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Ontem · 18:10 · M-Pesa</span>
+              </div>
+            </div>
+            <span class="font-headline text-title-md text-light-error tabular-nums shrink-0" data-design-text-token="title-md">– MT 900,00</span>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2x2 Analytics Charts Grid -->
+      <section aria-label="Análise de desempenho" class="grid grid-cols-1 lg:grid-cols-2 gap-gutter-md items-stretch">
+
+        <!-- Chart 1: ÚLTIMOS 6 MESES -->
+        <article class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">ÚLTIMOS 6 MESES</h3>
+            <span id="six-months-tooltip" class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">dez: +MT 64,3k / –MT 21,8k</span>
+          </header>
+
+          <div class="w-full overflow-hidden">
+            <svg viewBox="0 0 460 170" class="w-full h-44" role="img" aria-label="Gráfico de Entradas e Saídas nos últimos 6 meses">
+              <defs>
+                <linearGradient id="gradEntradas" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#1D63ED" stop-opacity="0.22"></stop>
+                  <stop offset="100%" stop-color="#1D63ED" stop-opacity="0.0"></stop>
+                </linearGradient>
+              </defs>
+              <!-- Gridlines -->
+              <line x1="20" y1="30" x2="440" y2="30" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="80" x2="440" y2="80" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="130" x2="440" y2="130" stroke="#DCE4F2"></line>
+
+              <!-- Area Entradas -->
+              <path d="M 30 98 C 70 92, 95 82, 110 82 C 150 82, 175 68, 190 66 C 230 60, 255 72, 270 70 C 310 64, 335 46, 350 44 C 390 38, 415 32, 430 28 L 430 130 L 30 130 Z" fill="url(#gradEntradas)"></path>
+
+              <!-- Line Entradas (Blue) -->
+              <path d="M 30 98 C 70 92, 95 82, 110 82 C 150 82, 175 68, 190 66 C 230 60, 255 72, 270 70 C 310 64, 335 46, 350 44 C 390 38, 415 32, 430 28" fill="none" stroke="#1D63ED" stroke-width="2.5" stroke-linecap="round"></path>
+
+              <!-- Line Saídas (Red) -->
+              <path d="M 30 116 C 70 114, 95 112, 110 112 C 150 112, 175 104, 190 105 C 230 107, 255 110, 270 109 C 310 106, 335 100, 350 100 C 390 100, 415 98, 430 96" fill="none" stroke="#EF4444" stroke-width="2.2" stroke-linecap="round"></path>
+
+              <!-- Interactive Data Dots -->
+              <g class="cursor-pointer">
+                <circle cx="30" cy="98" r="4" fill="#FFFFFF" stroke="#1D63ED" stroke-width="2" data-month="jul" data-in="MT 38,2k" data-out="MT 16,4k" class="month-dot"></circle>
+                <circle cx="110" cy="82" r="4" fill="#FFFFFF" stroke="#1D63ED" stroke-width="2" data-month="ago" data-in="MT 44,5k" data-out="MT 17,9k" class="month-dot"></circle>
+                <circle cx="190" cy="66" r="4" fill="#FFFFFF" stroke="#1D63ED" stroke-width="2" data-month="set" data-in="MT 51,0k" data-out="MT 19,2k" class="month-dot"></circle>
+                <circle cx="270" cy="70" r="4" fill="#FFFFFF" stroke="#1D63ED" stroke-width="2" data-month="out" data-in="MT 49,8k" data-out="MT 18,5k" class="month-dot"></circle>
+                <circle cx="350" cy="44" r="4" fill="#FFFFFF" stroke="#1D63ED" stroke-width="2" data-month="nov" data-in="MT 58,9k" data-out="MT 20,1k" class="month-dot"></circle>
+                <circle cx="430" cy="28" r="5" fill="#1D63ED" stroke="#FFFFFF" stroke-width="2" data-month="dez" data-in="MT 64,3k" data-out="MT 21,8k" class="month-dot"></circle>
+              </g>
+
+              <!-- X Axis Labels -->
+              <text x="30" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">jul.</text>
+              <text x="110" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">ago.</text>
+              <text x="190" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">set.</text>
+              <text x="270" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">out.</text>
+              <text x="350" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">nov.</text>
+              <text x="430" y="152" text-anchor="middle" fill="#06246B" font-size="11" font-weight="600" font-family="Instrument Sans">dez.</text>
+            </svg>
+          </div>
+
+          <footer class="flex items-center gap-gutter-md">
+            <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-brand-blue"></span>Entradas
+            </span>
+            <span class="inline-flex items-center gap-1.5 font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              <span class="w-2.5 h-2.5 rounded-full bg-brand-red"></span>Saídas
+            </span>
+          </footer>
+        </article>
+
+        <!-- Chart 2: DIAS DE MAIOR MOVIMENTO -->
+        <article class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">DIAS DE MAIOR MOVIMENTO</h3>
+            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-light-surface-container-low text-light-secondary font-label text-label-sm" data-design-text-token="label-sm">Pico: Sábado</span>
+          </header>
+
+          <div class="w-full overflow-hidden">
+            <svg viewBox="0 0 460 170" class="w-full h-44" role="img" aria-label="Gráfico semanal de dias de maior movimento">
+              <line x1="20" y1="30" x2="440" y2="30" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="80" x2="440" y2="80" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="130" x2="440" y2="130" stroke="#DCE4F2"></line>
+
+              <!-- Bars -->
+              <rect x="34" y="88" width="28" height="42" rx="6" fill="#DCE9FF"></rect>
+              <rect x="96" y="72" width="28" height="58" rx="6" fill="#B6C4FF"></rect>
+              <rect x="158" y="64" width="28" height="66" rx="6" fill="#B6C4FF"></rect>
+              <rect x="220" y="56" width="28" height="74" rx="6" fill="#8BA8FF"></rect>
+              <rect x="282" y="48" width="28" height="82" rx="6" fill="#5F8BFF"></rect>
+              <rect x="344" y="34" width="28" height="96" rx="6" fill="#1D63ED"></rect>
+              <rect x="406" y="24" width="28" height="106" rx="6" fill="#06246B"></rect>
+
+              <!-- X Axis Labels -->
+              <text x="48" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">Dom</text>
+              <text x="110" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">Seg</text>
+              <text x="172" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">Ter</text>
+              <text x="234" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">Qua</text>
+              <text x="296" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">Qui</text>
+              <text x="358" y="152" text-anchor="middle" fill="#1D63ED" font-size="11" font-weight="600" font-family="Instrument Sans">Sex</text>
+              <text x="420" y="152" text-anchor="middle" fill="#06246B" font-size="11" font-weight="600" font-family="Instrument Sans">Sáb</text>
+            </svg>
+          </div>
+
+          <footer>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Sexta e Sábado concentram 41% das vendas semanais.</p>
+          </footer>
+        </article>
+
+        <!-- Card 3: PRODUTO MAIS LUCRATIVO -->
+        <article class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">PRODUTO MAIS LUCRATIVO</h3>
+            <span class="font-label text-label-sm text-brand-emerald" data-design-text-token="label-sm">Margem líquida</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Pão Francês (Lote 50 un.)</span>
+                <span class="font-mono text-mono-sm text-brand-emerald tabular-nums" data-design-text-token="mono-sm">48% · MT 8.940</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-low overflow-hidden">
+                <div class="h-full w-4/5 rounded-full bg-light-primary-container"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Bolo de Chocolate Inteiro</span>
+                <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">42% · MT 5.460</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-low overflow-hidden">
+                <div class="h-full w-3/5 rounded-full bg-light-secondary"></div>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex items-center justify-between">
+                <span class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Croissant de Manteiga</span>
+                <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">39% · MT 3.820</span>
+              </div>
+              <div class="w-full h-2 rounded-full bg-light-surface-container-low overflow-hidden">
+                <div class="h-full w-2/5 rounded-full bg-brand-emerald"></div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Chart 4: HORA MAIS FORTE — DETALHE -->
+        <article class="h-full p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col justify-between gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">HORA MAIS FORTE — DETALHE</h3>
+            <span class="font-mono text-mono-sm text-light-secondary tabular-nums" data-design-text-token="mono-sm">08h (Pico: 34 vendas/h)</span>
+          </header>
+
+          <div class="w-full overflow-hidden">
+            <svg viewBox="0 0 460 170" class="w-full h-44" role="img" aria-label="Curva horária de movimento">
+              <defs>
+                <linearGradient id="gradHora" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#06246B" stop-opacity="0.18"></stop>
+                  <stop offset="100%" stop-color="#06246B" stop-opacity="0.0"></stop>
+                </linearGradient>
+              </defs>
+              <line x1="20" y1="30" x2="440" y2="30" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="80" x2="440" y2="80" stroke="#DCE4F2" stroke-dasharray="3 3"></line>
+              <line x1="20" y1="130" x2="440" y2="130" stroke="#DCE4F2"></line>
+
+              <!-- Area -->
+              <path d="M 30 126 C 65 124, 85 110, 105 92 C 130 68, 155 26, 175 26 C 200 26, 225 78, 250 86 C 280 96, 305 56, 330 52 C 360 48, 390 95, 430 120 L 430 130 L 30 130 Z" fill="url(#gradHora)"></path>
+
+              <!-- Line -->
+              <path d="M 30 126 C 65 124, 85 110, 105 92 C 130 68, 155 26, 175 26 C 200 26, 225 78, 250 86 C 280 96, 305 56, 330 52 C 360 48, 390 95, 430 120" fill="none" stroke="#1D63ED" stroke-width="2.5" stroke-linecap="round"></path>
+
+              <!-- Peak Highlight -->
+              <circle cx="175" cy="26" r="5" fill="#06246B" stroke="#FFFFFF" stroke-width="2"></circle>
+              <circle cx="330" cy="52" r="4" fill="#1D63ED" stroke="#FFFFFF" stroke-width="2"></circle>
+
+              <!-- X Axis Labels -->
+              <text x="30" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">00h</text>
+              <text x="102" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">04h</text>
+              <text x="175" y="152" text-anchor="middle" fill="#06246B" font-size="11" font-weight="600" font-family="Instrument Sans">08h</text>
+              <text x="247" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">12h</text>
+              <text x="320" y="152" text-anchor="middle" fill="#1D63ED" font-size="11" font-weight="600" font-family="Instrument Sans">16h</text>
+              <text x="392" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">20h</text>
+              <text x="432" y="152" text-anchor="middle" fill="#505F76" font-size="11" font-family="Instrument Sans">22h</text>
+            </svg>
+          </div>
+
+          <footer>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Maior fluxo entre 07h30–09h30 e lanche das 16h–18h.</p>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Bottom Card: SUGESTÃO DO DIA -->
+      <section aria-label="Sugestão do dia" class="p-gutter-lg rounded-lg bg-light-surface-container-lowest border border-light-outline-variant shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex items-start sm:items-center gap-gutter-md">
+          <div class="w-10 h-10 rounded-full bg-light-surface-container-low text-light-primary-container flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">lightbulb</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <h3 class="font-label text-label-md uppercase text-light-on-surface-variant" data-design-text-token="label-md">SUGESTÃO DO DIA</h3>
+            <p class="font-body text-body-md text-light-on-surface text-pretty" data-design-text-token="body-md">
+              Os dias de maior movimento (Sex–Sáb) ajudam a decidir quanto produzir sem desperdiçar. Reforça a fornada das 07h30.
+            </p>
+          </div>
+        </div>
+
+        <a href="#calculadora" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-surface-container-low text-light-primary hover:bg-light-surface-container transition-colors duration-state-change shrink-0">
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Ajustar produção</span>
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_outward</span>
+        </a>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    (function () {
+      // Mobile nav toggle
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var sidebarNav = document.getElementById('sidebar-nav');
+      if (mobileBtn && sidebarNav) {
+        mobileBtn.addEventListener('click', function () {
+          sidebarNav.classList.toggle('hidden');
+          sidebarNav.classList.toggle('flex');
+        });
+      }
+
+      // Close welcome banner
+      var closeBanner = document.getElementById('close-banner-btn');
+      var welcomeBanner = document.getElementById('welcome-banner');
+      if (closeBanner && welcomeBanner) {
+        closeBanner.addEventListener('click', function () {
+          welcomeBanner.setAttribute('hidden', '');
+        });
+      }
+
+      // Period toggle on Hero Balance card
+      var periodBtns = document.querySelectorAll('.period-btn');
+      var heroBalance = document.getElementById('hero-balance');
+      var heroSubtitle = document.getElementById('hero-subtitle');
+      var heroEntradas = document.getElementById('hero-entradas');
+      var heroSaidas = document.getElementById('hero-saidas');
+
+      var periodData = {
+        hoje: {
+          balance: 'MT 18.450,00',
+          subtitle: '42 vendas · 4 saídas',
+          entradas: '+ MT 21.200,00',
+          saidas: '– MT 2.750,00'
+        },
+        semana: {
+          balance: 'MT 89.640,00',
+          subtitle: '238 vendas · 19 saídas',
+          entradas: '+ MT 104.900,00',
+          saidas: '– MT 15.260,00'
+        }
+      };
+
+      periodBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var key = btn.getAttribute('data-period');
+          var d = periodData[key];
+          if (!d) return;
+
+          periodBtns.forEach(function (b) {
+            b.classList.remove('bg-light-secondary', 'text-light-on-secondary');
+            b.classList.add('text-light-inverse-primary');
+          });
+          btn.classList.add('bg-light-secondary', 'text-light-on-secondary');
+          btn.classList.remove('text-light-inverse-primary');
+
+          heroBalance.textContent = d.balance;
+          heroSubtitle.textContent = d.subtitle;
+          heroEntradas.textContent = d.entradas;
+          heroSaidas.textContent = d.saidas;
+        });
+      });
+
+      // Filter movements
+      var filterBtns = document.querySelectorAll('.mov-filter-btn');
+      var movRows = document.querySelectorAll('.mov-row');
+
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var filter = btn.getAttribute('data-filter');
+          filterBtns.forEach(function (b) {
+            b.classList.remove('bg-light-primary-container', 'text-light-on-primary-container');
+            b.classList.add('text-light-on-surface-variant');
+          });
+          btn.classList.add('bg-light-primary-container', 'text-light-on-primary-container');
+          btn.classList.remove('text-light-on-surface-variant');
+
+          movRows.forEach(function (row) {
+            var type = row.getAttribute('data-type');
+            if (filter === 'todos' || filter === type) {
+              row.removeAttribute('hidden');
+            } else {
+              row.setAttribute('hidden', '');
+            }
+          });
+        });
+      });
+
+      // Interactive month dots on 6-month chart
+      var monthDots = document.querySelectorAll('.month-dot');
+      var tooltip = document.getElementById('six-months-tooltip');
+      monthDots.forEach(function (dot) {
+        dot.addEventListener('mouseenter', function () {
+          if (!tooltip) return;
+          var m = dot.getAttribute('data-month');
+          var i = dot.getAttribute('data-in');
+          var o = dot.getAttribute('data-out');
+          tooltip.textContent = m + ': +' + i + ' / –' + o;
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

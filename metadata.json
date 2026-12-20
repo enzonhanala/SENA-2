@@ -1,0 +1,6 @@
+{
+  "name": "SENA Padaria ERP",
+  "description": "Sistema de gestão para padaria com visão geral financeira, calculadora de preço, fluxo de caixa, equipa e relatórios em Meticais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
